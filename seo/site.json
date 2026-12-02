@@ -1,0 +1,11 @@
+{
+  "name": "Beaumont Shower Doors",
+  "url": "https://beaumontshowerdoors.com",
+  "gsc_property": "https://beaumontshowerdoors.com/",
+  "recipients": ["max@fihmaadvisory.com"],
+  "brand_terms": ["beaumont shower doors"],
+  "content_globs": ["*.html"],
+  "content_exclude": ["index.html", "404.html"],
+  "non_topic_pages": ["/"],
+  "content_prefix": "/"
+}
