@@ -393,6 +393,7 @@ document.getElementById('quoteForm').addEventListener('submit',function(e){
     });
   }).then(function(){
     submitting.style.display='none';
+    if (window.gtag) { gtag('event', 'generate_lead', { form_name: 'estimate_request' }); }
     success.style.display='block';
     success.scrollIntoView({behavior:'smooth',block:'nearest'});
     document.getElementById('quoteForm').reset();
